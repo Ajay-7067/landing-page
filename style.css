@@ -1,0 +1,268 @@
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body{  
+  font-family: "Poppins", sans-serif;
+  background:#f9f3ee;  
+  display:grid;
+  place-items:center;
+  color:#273440;
+}
+
+.panel{
+  width:100%;
+  background-color:#f9f3ee;
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  gap:1rem;
+  padding:20px;
+}
+
+.header{
+  display:grid;
+  grid-template-columns: 72px 1fr;
+  align-items:center;
+  border-bottom:1px solid rgba(0,0,0,0.2);
+  padding-bottom:1rem;
+}
+
+.logo img{
+  width:50px;
+  height:auto;
+  display:block
+}
+
+.nav{
+  display:grid;
+  grid-auto-flow:column;
+  justify-self:end;
+  align-items:center;
+  gap:1.6rem;
+  color:#8b7f79;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#8b7f79;
+  padding:6px 4px;
+  border-radius:6px
+}
+
+.nav a:hover{
+  color: #3988ff;
+}
+
+.nav a.signup{
+  background:#000;
+  color:#fff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-weight:600;
+}
+
+.nav a.signup:hover{
+  background:white;
+  color: black;
+  cursor:pointer
+}
+
+
+.hero{
+  display:grid;
+  grid-template-columns: 1fr 520px;
+  gap:2rem;
+  align-items:center;
+  padding-left: 15px;
+}
+
+
+.hero-text{
+  padding-right:1rem;
+}
+
+.accent{
+  font-family:"Playfair Display", serif;
+  font-weight:600;
+  font-size:clamp(1.4rem,4vw,2.4rem);
+  color:#222;
+  font-style:italic;
+  margin-bottom:0.2rem;
+}
+
+.main-title{
+  font-family:"Playfair Display", serif;
+  font-size:5rem;
+  line-height:0.90;
+  letter-spacing:-1px;
+  color:transparent;
+  background:linear-gradient(90deg,#b7582a,#6b3b7f);
+  -webkit-background-clip:text;
+  margin-bottom:0.6rem;
+}
+.main-title span{
+  display:inline-block;
+}
+
+.sub{
+  color: black;
+  max-width:46ch;
+  margin-bottom:1rem;
+  font-size:clamp(0.95rem,1.3vw,1.05rem);
+}
+
+.card-strip{
+  display:grid;
+  width: 680px;
+  grid-template-columns: repeat(3, minmax(160px,1fr));
+  margin-top:1.2rem;
+}
+
+.mini-card{
+  background:#ede9e6;
+  width:200px;
+  border-top-left-radius: 48%;
+  border-top-right-radius: 48%;
+  padding:1rem;
+  text-align:center;
+  transition:transform .28s ease, box-shadow .28s ease;
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  align-items:center;
+  gap:0.6rem;
+  border: #fff;
+  border-width: 1px;
+}
+.mini-card:hover{
+  transform:translateY(-6px) scale(1.02); 
+  box-shadow:0 14px 30px rgba(0,0,0,0.12)
+  }
+
+.mini-img{
+  width:100px;height:100px;border-radius:50%;
+  display:grid;
+  place-items:center;
+  margin:0 auto;
+}
+.mini-img img{
+  max-width:100%;
+  max-height:100%;
+  display:block;
+}
+
+.mini-card .meta{
+  font-size:1.2rem;
+  color:black;
+}
+
+.mini-card .meta strong{
+  display:block;
+  font-weight:600;
+  color:black;
+}
+.price{
+  background:#fff;
+  padding: 20px 60px;
+  font-weight:700;
+  color:black;
+  justify-self:center;
+  width:max-content;
+  margin-top:6px;
+}
+
+.hero-visual{
+  position:relative;
+  height:450px;
+  display:grid;
+  align-items:center;
+  justify-items:center;
+}
+
+.hero-visual .hand{
+  width:400px;
+  height:auto;
+  position:relative;
+  z-index:4;
+  transform:translateX(40px);
+}
+
+.hero-visual .stone{
+  position:absolute;
+  right:250px;
+  top:50px;
+  width:200px;
+  z-index:6;
+  transform:rotate(-12deg);
+}
+
+.hero-visual .star{
+  position:absolute;
+  top:18px;
+  left:22px;
+  width:40px;
+  opacity:0.95;
+  z-index:8;
+}
+
+
+.start-btn{
+  position:absolute;
+  left:10%;
+  top:85%;
+  transform:translate(-50%,-50%);
+  background:linear-gradient(180deg,#0b1720,#24303a);
+  color:#fff;
+  padding:20px 40px;
+  border-radius:28px;
+  border:none;
+  cursor:pointer;
+  font-weight:700;
+  box-shadow:0 10px 24px rgba(9,13,16,0.3);
+  transition:transform .22s ease, background .22s ease;
+  z-index:9;
+}
+
+.start-btn:hover{
+  transform:translate(-50%,-50%) scale(1.08);
+   background:linear-gradient(90deg,#162833,#2e5b56)
+  }
+
+
+.barcode-wrap{
+  position:absolute;
+  bottom:-50px;
+  right:120px;
+  background:#fff;
+  padding:14px 18px;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.8);
+  z-index:3;
+  width: 250px;
+}
+.barcode-wrap .barcode{
+  height:50px;
+  display:block
+}
+
+.footer{
+  border-top:1px solid rgba(0,0,0,0.05);
+  padding-top:1rem;
+  display:grid;
+  grid-auto-flow:column;
+  justify-content:space-between;
+  align-items:center;
+  font-weight:600;
+  color:var(--muted);
+  gap:1rem;
+  font-size:0.95rem;
+}
