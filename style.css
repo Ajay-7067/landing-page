@@ -179,7 +179,8 @@ body{
   width:max-content;
   margin-top:6px;
 }
-
+ /* #facing difficulty to set position of hero text and hand position to set behind the barcode ,this process 
+ took time*/
 .hero-visual{
   position:relative;
   height:450px;
