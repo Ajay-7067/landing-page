@@ -10,6 +10,10 @@ What I Struggled With
 The most challenging part of this project was achieving the precise overlapping and responsive positioning of the .hand, .stone, and .barcode elements within the grid layout.Balancing visual accuracy with responsiveness took considerable experimentation and refinement.
 
 
+facing issue comment-
+
+i face issue in line 182 and 183 in css file.
+
 
 
 Resources Used-
